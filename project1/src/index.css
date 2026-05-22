@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html, body, #root {
+  min-height: 100%;
+}
+
+body {
+  @apply bg-surface-50 text-slate-900;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button, input {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(59, 130, 246, 0.2);
+}
+
+.hero-glow {
+  background-image: radial-gradient(circle at top left, rgba(59, 130, 246, 0.16), transparent 40%), radial-gradient(circle at top right, rgba(37, 99, 235, 0.22), transparent 30%);
+}
+
+.card {
+  @apply bg-white rounded-[32px] shadow-soft border border-surface-200;
+}
